@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Termite BD — উইপোকা</title><meta name="description" content="Offline bilingual guide to termites (উইপোকা) in Bangladesh: species, colony castes, home risk checker, sighting log and quiz.">
+<link rel="stylesheet" href="css/styles.css"></head><body>
+<header><div class="wrap"><div class="hero"><div><h1>Termite BD <span>উইপোকা</span></h1>
+<p id="sub">Offline bilingual guide to Bangladesh's termites — tea-garden species, colony castes, a home risk checker, your sighting log and a quiz. No network, no account.</p></div>
+<button id="langBtn" type="button">বাংলা</button></div>
+<nav id="tabs" aria-label="Sections"></nav></div></header>
+<main class="wrap">
+<section id="tab-guide" class="tab"><h2 data-i="guideH"></h2><div id="facts" class="grid"></div>
+<p class="note" data-i="guideNote"></p></section>
+<section id="tab-species" class="tab" hidden><h2 data-i="spH"></h2>
+<div class="row"><input id="q" type="search" aria-label="Search species">
+<select id="hab"><option value="all">All / সব</option><option value="livewood">Live-wood / জীবন্ত কাঠ</option><option value="scavenger">Scavenging / ময়লা-পরিষ্কারক</option><option value="urban">Urban / শহুরে</option></select></div>
+<p id="spCount" class="note"></p><div id="spList" class="grid"></div><p id="spEmpty" class="note" hidden></p></section>
+<section id="tab-colony" class="tab" hidden><h2 data-i="colonyH"></h2><div id="castes" class="grid"></div>
+<h3 data-i="riskH"></h3><p data-i="riskP"></p><div id="signs"></div>
+<button id="rBtn" type="button" data-i="checkRisk"></button><p id="rOut" class="result" aria-live="polite"></p></section>
+<section id="tab-log" class="tab" hidden><h2 data-i="logH"></h2>
+<div class="row"><input id="sPlace" aria-label="Place"><input id="sDate" type="date">
+<select id="sSign" aria-label="Sign"></select>
+<input id="sCount" type="number" min="1" value="1" aria-label="Count"><button id="sAdd" type="button" data-i="add"></button></div>
+<p id="sMsg" class="note" aria-live="polite"></p><div id="sList"></div>
+<div class="row"><button id="expBtn" type="button" data-i="exp"></button>
+<label class="fileBtn"><span data-i="imp"></span><input id="impFile" type="file" accept=".json,application/json" hidden></label>
+<button id="wipeBtn" type="button" data-i="wipe"></button></div></section>
+<section id="tab-quiz" class="tab" hidden><h2 data-i="quizH"></h2><form id="quizForm"></form>
+<button id="qBtn" type="button" data-i="check"></button><p id="qOut" class="result" aria-live="polite"></p><p id="qBest" class="note"></p></section>
+</main>
+<footer class="wrap"><p id="foot"></p></footer>
+<script src="js/core.js"></script><script src="js/app.js"></script></body></html>
